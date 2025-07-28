@@ -16,5 +16,9 @@ export class UpdateFireDto {
 
   @IsOptional()
   @IsNumber()
-  temperature?: number;
+  latitude?: number;
+
+  @IsOptional()
+  @IsNumber()
+  longitude?: number;
 }

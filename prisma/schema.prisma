@@ -18,4 +18,6 @@ model Fire {
   location  String
   severity  Int
   reportedAt DateTime @default(now())
+  latitude  Float?
+  longitude Float?
 }
